@@ -27,9 +27,9 @@ jobs:
       run: npx playwright test
 
     - name: Pubish HTML report  
-    - uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
         name: playwright-report
         path: playwright-report/
-        retention-days: 31
+        retention-days: 30
